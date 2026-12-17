@@ -186,11 +186,6 @@ According to the project's technical documentation, the localization implementat
 3. Configure the backend API connection.
 4. Run the application on an Android emulator or physical device.
 
-For additional instructions, refer to the documentation inside each directory:
-
-- [Frontend documentation](./frontend/README.md)
-- [Backend documentation](./backend/README.md)
-
 ### Academic context
 
 | | |
@@ -353,11 +348,6 @@ Según la documentación técnica del proyecto, la implementación de localizaci
 2. Sincronizar las dependencias de Gradle.
 3. Configurar la conexión con la API del backend.
 4. Ejecutar la aplicación en un emulador o dispositivo Android.
-
-Para consultar instrucciones adicionales:
-
-- [Documentación del Frontend](./frontend/README.md)
-- [Documentación del Backend](./backend/README.md)
 
 ### Contexto académico
 
